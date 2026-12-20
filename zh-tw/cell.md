@@ -1193,6 +1193,7 @@ TEXTAFTER        | 傳回在特定字元或字串之後出現的文字
 TEXTBEFORE       | 傳回特定字元或字串之前的文字
 TEXTJOIN         | 合併多個範圍和/或字串中的文字
 TIME             | 傳回特定時間的序列值
+TEXTSPLIT        | 使用欄分隔符號和列分隔符號分割文字字串
 TIMEVALUE        | 將文字形式的時間轉換為序列值
 T.INV            | 以機率函式和自由度為形式，傳回 Student T 分配的 t 值
 T.INV.2T         | 傳回 Student T 分配的反函式值

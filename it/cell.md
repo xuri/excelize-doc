@@ -1141,6 +1141,7 @@ ROMANO                      | Restituisce il numero come numero romano sotto for
 ARROTONDA                   | Arrotonda un numero a un numero specificato di cifre
 ARROTONDA.PER.DIF           | Arrotonda il valore assoluto di un numero per difetto
 ARROTONDA.PER.ECC           | Arrotonda il valore assoluto di un numero per eccesso
+DIVIDI.TESTO                | Divide le stringhe di testo utilizzando delimitatori di colonna e di riga
 RIF.RIGA                    | Restituisce il numero di riga di un riferimento
 RIGHE                       | Restituisce il numero di righe in un riferimento
 RIT.INVEST.EFFETT           | Restituisce un tasso di interesse equivalente per la crescita di un investimento

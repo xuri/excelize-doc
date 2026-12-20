@@ -1198,6 +1198,7 @@ TEXTO                    | Formata um número e Converte-o em texto
 TEXTODEPOIS              | Devolve texto que ocorre depois de um determinado caráter ou cadeia
 TEXTOANTES               | Devolve texto que ocorre antes de um determinado caráter ou cadeia
 UNIRTEXTO                | Combina o texto a partir de múltiplos intervalos e/ou cadeias
+DIVIDIRTEXTO             | Divide cadeias de texto usando delimitadores de coluna e de linha
 TEMPO                    | Devolve o número de série de um determinado tempo
 VALOR.TEMPO              | Converte um tempo em forma de texto num número de série
 INV.T                    | Retorna o valor t da distribuição t de Student como uma função da probabilidade e dos grausdeliberdade

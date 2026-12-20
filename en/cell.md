@@ -1190,6 +1190,7 @@ TEXT                     | Formats a number and converts it to text
 TEXTAFTER                | Returns text that occurs after given character or string
 TEXTBEFORE               | Returns text that occurs before a given character or string
 TEXTJOIN                 | Combines the text from multiple ranges and/or strings
+TEXTSPLIT                | Splits text strings by using column and row delimiters
 TIME                     | Returns the serial number of a particular time
 TIMEVALUE                | Converts a time in the form of text to a serial number
 T.INV                    | Returns the t-value of the Student's t-distribution as a function of the probability and the degrees of freedom

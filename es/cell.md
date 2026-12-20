@@ -1194,6 +1194,7 @@ TEXTO                    | Da formato a un número y lo convierte en texto
 TEXTODESPUES             | Devuelve texto que aparece después de un carácter o una cadena determinados
 TEXTOANTES               | Devuelve el texto que aparece antes de un carácter o una cadena determinados
 UNIRCADENAS              | Combinar el texto de múltiples rangos o cadenas
+DIVIDIRTEXTO             | Divide cadenas de texto mediante delimitadores de columna y fila
 NSHORA                   | Devuelve el número de serie de una hora determinada
 HORANUMERO               | Convierte una hora en un número de serie en formato de texto
 T.INV                    | Devuelve el valor t de la distribución t del Estudiante como función de la probabilidad y los grados de libertad

@@ -1194,6 +1194,7 @@ TEXT                      | Formatiert eine Zahl und wandelt sie in Text um
 TEXTNACH                  | Gibt Text zurück, der nach einem bestimmten Zeichen oder einer Zeichenfolge auftritt
 TEXTVOR                   | Gibt Text zurück, der vor einem bestimmten Zeichen oder einer bestimmten Zeichenfolge auftritt
 TEXTVERKETTEN             | Kombiniert den Text aus mehreren Bereichen und/oder Zeichenfolgen
+TEXTTEILEN                | Teilt Textzeichenfolgen mithilfe von Spalten- und Zeilentrennzeichen auf
 ZEIT                      | Gibt die fortlaufende Zahl einer bestimmten Uhrzeit zurück
 ZEITWERT                  | Wandelt eine Uhrzeit in Form von Text in eine fortlaufende Zahl um
 T.INV                     | Gibt den t-Wert der (Student) t-Verteilung als Funktion der Wahrscheinlichkeit und der Freiheitsgrade zurück
